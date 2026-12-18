@@ -121,6 +121,22 @@ I'm a Full-Stack Software Engineer building **web, mobile, desktop, and AI-power
 
 <div align="center">
 
+## 📊 GitHub Stats 📈
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codersachin18&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+---
+
+<div align="center">
+
 ## 📫 Let's Connect & Collaborate! 🤝
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
