@@ -1,6 +1,6 @@
 <div align="left">
 
-# 👋 Hi, I'm <span style="background: linear-gradient(90deg, #6366F1, #8B5CF6, #EC4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; color: #6366F1;">Sachin Jagtap</span>
+# 👋 Hi, I'm <span style="color: #6366F1;">Sachin Jagtap</span>
 
 ## Full-Stack Software Engineer
 
